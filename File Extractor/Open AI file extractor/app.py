@@ -1,9 +1,10 @@
+import os
+from dotenv import load_dotenv
 from openai import OpenAI
 
-# Replace with your OpenAI API key
-OPENAI_API_KEY = "YOUR_OPENAI_API_KEY"
+load_dotenv()
 
-client = OpenAI(api_key=OPENAI_API_KEY)
+client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
 
 # Path to your PDF file
 file_path = "C:\Users\Kaviya\Downloads\Text Module.pdf"
